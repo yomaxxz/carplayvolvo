@@ -1,0 +1,32 @@
+Nemoplay, which goes on from Nemoview | Personal, noncommercial project
+Experimental. Not affiliated with Volvo or Apple.
+
+Copyright (C) 2026 Zephyre195
+Upstream project: Lysview (https://github.com/Lystic317/lysviewv2.0).
+How the screen is taken for the iPhone (view/carplay.c), and that a picture which is just being taken away does not count as a silent decoder
+(view/graph30.c), are from kaamo5's fork of Lysview for the IHU 3.0 (https://github.com/kaamo5/lysviewv2.0, GPL 2).
+Copyright (C) 2026 aaayd (https://github.com/aaayd): the window, log, H.264, video decoder and drawing code come from
+SensusAuto 0.1.0-beta and SensusMirror 0.2.2-beta (https://github.com/aaayd/SPAppstore-Repo, branch beta).
+
+This program is free software: GNU General Public License version 2, see GPL-2.0.txt. It comes without any warranty.
+Its source code goes with every copy, or is offered where the copy came from.
+
+The small runtime and CE build tools are by X119 and OpenIHU contributors: see openihu.txt (MIT).
+Credit to sls13n for Sensus Qt interface research (MIT).
+OpenIHU also showed that CarPlay can fill a Sensus screen, and what size in millimetres it needs.
+
+No vehicle software, CarPlay implementation or Qt libraries are included.
+
+ca.pem is Mozilla's list of certificate authorities, as the Python package certifi has it: Mozilla Public License 2.0, https://mozilla.org/MPL/2.0/.
+How a site is registered with the unit was found by aaayd for SPAppstore.
+JPEG pictures are decoded by stb_image by Sean Barrett and others (public domain, https://github.com/nothings/stb).
+
+The IHU 3.0 DirectShow graph, ARM thread entry and graph tests are from aaayd's
+Android Auto+ (https://github.com/aaayd/SensusAndroidAutoPlus), under GPL 3.0;
+see licenses/AndroidAuto-GPL-3.0.txt and licenses/AndroidAuto-THIRD-PARTY.md.
+That the video surface must be left alone while the reversing camera has the display, and that the filters are made anew
+afterwards, is from the same project (its change 78892d0 of 27 December 2026, by Salru13, who saw it in a car).
+That a phone is not asked in the first moment, the name that keeps two CarPlay apps apart, the fast copy out of the
+decoder's memory, that a lock left by an ended program counts as free, that an unknown display mode may be the camera's
+for as long as it stays, and that the app goes into full view by itself after it was opened, are from nis057489's
+Sensus-CarPlay-Core and CarPlay Full (https://github.com/nis057489/Sensus-CarPlay-Core, GPL 2).
